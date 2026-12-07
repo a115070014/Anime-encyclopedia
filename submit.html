@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>尋番協尋與收錄投稿｜AniAtlas 隱番圖鑑庫</title>
+  <meta name="description" content="查看動漫標籤設計邏輯、常見尋番問答，並提供冷門動漫推薦投稿或記憶線索協尋表單。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">A</span>
+        <span>AniAtlas<span class="brand-sub">隱番圖鑑庫</span></span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="切換導覽選單" aria-expanded="false">☰</button>
+      <nav aria-label="主導覽列">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="catalog.html" class="nav-link">全部動漫圖鑑</a></li>
+          <li><a href="gems.html" class="nav-link">冷門遺珠專區</a></li>
+          <li><a href="submit.html" class="nav-link active" aria-current="page">尋番與投稿</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 頁面頂部 Banner -->
+    <section class="page-banner page-banner--submit">
+      <div class="container">
+        <span class="section-eyebrow">CLUE REQUEST & CONTRIBUTION</span>
+        <h1>尋番線索協尋與冷門推薦投稿</h1>
+        <p>
+          圖鑑裡還沒找到你腦海中的那部動畫嗎？或是你有私藏多年、卻鮮少人知道的冷門佳作？歡迎留下線索或推薦收錄！
+        </p>
+      </div>
+    </section>
+
+    <!-- 標籤分類準則 -->
+    <section class="section-pad surface-band">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">TAGGING METHODOLOGY</span>
+          <h2 class="section-title">我們如何設計「找得到動漫」的記憶標籤？</h2>
+          <p class="section-subtitle">一般資料庫只有「熱血、奇幻、愛情」，但這對想不起片名幾乎沒有幫助。我們改從記憶最容易殘留的三個切面建立索引：</p>
+        </header>
+        <div class="grid-3">
+          <article class="info-card">
+            <h3>1. 強視覺與角色外貌線索</h3>
+            <p>例如「銀髮/白髮角色」、「非人主角」、「雙主角」與「實驗美術」，往往比劇情名字更快浮現在腦海。</p>
+          </article>
+          <article class="info-card">
+            <h3>2. 敘事結構與氣氛體驗</h3>
+            <p>例如「時間迴圈」、「單元劇」、「無反派」或「致鬱反轉」，能迅速區分作品到底偏向治癒還是懸疑。</p>
+          </article>
+          <article class="info-card">
+            <h3>3. 具體道具與一句話場景</h3>
+            <p>每部收錄作品皆附上「記憶線索欄」，濃縮「AR眼鏡」、「太空垃圾」、「灰色小翅膀」等高辨識度關鍵詞。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 常見問題 FAQ Accordion -->
+    <section class="section-pad">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+          <h2 class="section-title">常見尋番與圖鑑使用問題 (FAQ)</h2>
+        </header>
+        <div class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>Q1：我真的完全忘記片名，只記得某個奇怪畫面，該怎麼查？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="faq-panel" hidden>
+              請前往 <a href="catalog.html" style="color: var(--color-accent); text-decoration: underline;">全部動漫圖鑑</a>，先將搜尋框保留空白，只勾選 1～2 個最確定的標籤（例如「公路旅行」或「非人主角」），再把一個模糊名詞（如「海象」、「列車」、「學校」）輸入關鍵字欄，就能即時比對所有作品的「記憶線索」與大綱。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Q2：怎麼看到目前網站裡「全部現有」的動漫作品？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-2" class="faq-panel" hidden>
+              只要點選導覽列的「全部動漫圖鑑」，頁面在未輸入關鍵字且未勾選標籤時，預設就會完整顯示站內目前收錄的所有 18 部動漫。篩選後只要按「清除所有篩選，顯示全部動漫」也能隨時回到完整清單。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>Q3：「極冷門遺珠」和「小眾口碑」的分類標準是什麼？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-3" class="faq-panel" hidden>
+              「極冷門遺珠」通常指當季討論度極低、發行年代較早或實驗性強烈、一般新番觀眾很少聽過的作品；「小眾口碑」則是在資深動畫迷圈內擁有極高評價，但相較主流商業大作仍屬較少人主動推廣的優質佳作。
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Q4：本網站是否有使用前端框架或需要後端帳號才能搜尋？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-4" class="faq-panel" hidden>
+              沒有！全站採用純靜態 HTML5、共用外部 CSS 與原生 JavaScript 打造，無需登入或編譯套件，在任何裝置瀏覽器開啟即可流暢檢索。
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 投稿與線索協尋表單 -->
+    <section class="section-pad surface-band">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">INTERACTIVE FORM</span>
+          <h2 class="section-title">投稿冷門動漫 / 提交尋番線索</h2>
+          <p class="section-subtitle">切換下方模式，選擇你想推薦作品給圖鑑收錄，或是提供線索請同好協助尋找片名。</p>
+        </header>
+
+        <div class="form-card">
+          <div class="form-tabs" role="tablist" aria-label="表單模式切換">
+            <button type="button" class="form-tab-btn is-active" data-mode="recommend">推薦冷門動漫收錄</button>
+            <button type="button" class="form-tab-btn" data-mode="find">請幫我找這部動漫（線索協尋）</button>
+          </div>
+
+          <form id="anime-submit-form" novalidate>
+            <input type="hidden" id="form-mode-input" value="recommend">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="user-nickname" class="form-label">您的暱稱 *</label>
+                <input type="text" id="user-nickname" class="form-input" placeholder="例如：深夜補番人" required>
+              </div>
+              <div class="form-field">
+                <label for="user-email" class="form-label">聯絡 Email *</label>
+                <input type="email" id="user-email" class="form-input" placeholder="name@example.com" required>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="entry-title" id="entry-title-label" class="form-label">推薦收錄的冷門動漫名稱 *</label>
+                <input type="text" id="entry-title" class="form-input" placeholder="例如：灰羽連盟 / Haibane Renmei" required>
+              </div>
+              <div class="form-field form-field--full">
+                <span class="form-label">符合的記憶與題材標籤（可複選）</span>
+                <div class="tag-checkbox-grid">
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="極冷門遺珠"> 極冷門遺珠</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="時間迴圈"> 時間迴圈</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="奇幻民俗"> 奇幻民俗</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="硬派科幻"> 硬派科幻</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="懸疑推理"> 懸疑推理</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="公路旅行"> 公路旅行</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="銀髮/白髮角色"> 銀髮/白髮角色</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="無反派"> 無反派</label>
+                  <label class="tag-check-label"><input type="checkbox" name="tags" value="實驗美術"> 實驗美術</label>
+                </div>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="entry-clue" id="entry-clue-label" class="form-label">推薦理由與建議記憶線索（幫助沒看過的人靠標籤搜尋）*</label>
+                <textarea id="entry-clue" class="form-textarea" placeholder="說明這部作品為什麼值得推薦，以及哪些特徵最容易被記住..." required></textarea>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem;">
+              <button type="submit" class="btn btn-primary">送出表單內容</button>
+            </div>
+
+            <div id="form-feedback" class="form-feedback" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">AniAtlas 隱番圖鑑庫</h3>
+          <p style="margin: 0; color: var(--text-muted); font-size: 0.92rem; max-width: 44ch;">
+            專為尋找冷門動漫、以及忘記片名時靠多維度標籤反查作品而設計的純靜態動漫百科全書。
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">網站頁面導覽</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁（快速線索入口）</a></li>
+            <li><a href="catalog.html">全部動漫圖鑑（現有全部收錄）</a></li>
+            <li><a href="gems.html">冷門遺珠專區</a></li>
+            <li><a href="submit.html">尋番與投稿</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">探索更多</h3>
+          <ul class="footer-links">
+            <li><a href="catalog.html">前往全部動漫圖鑑</a></li>
+            <li><a href="gems.html">逛逛冷門遺珠策展</a></li>
+            <li><a href="#top">回到頁面頂部 ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AniAtlas 隱番圖鑑庫｜純靜態多頁式動漫百科企劃實作</span>
+        <span>技術架構：HTML5 + 共用 style.css + 原生 JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

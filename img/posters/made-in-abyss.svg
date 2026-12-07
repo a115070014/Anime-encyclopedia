@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg-made-in-abyss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11292B"/>
+      <stop offset="100%" stop-color="#081316"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg-made-in-abyss)"/>
+  <rect x="14" y="14" width="452" height="272" rx="10" fill="none" stroke="#34D399" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="240" cy="135" r="85" fill="none" stroke="#34D399" stroke-width="2" opacity="0.45"/><circle cx="240" cy="135" r="58" fill="none" stroke="#F5B041" stroke-width="2" opacity="0.6"/><circle cx="240" cy="135" r="30" fill="#04080B" stroke="#FB7185" stroke-width="2.5"/><circle cx="240" cy="135" r="8" fill="#F5B041"/>
+  <text x="240" y="256" text-anchor="middle" fill="#F1F5F9" font-family="Georgia, serif" font-size="18" font-weight="700" letter-spacing="3">MADE IN ABYSS</text>
+  <text x="240" y="276" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12" letter-spacing="1">2017 · 奇幻深淵</text>
+</svg>

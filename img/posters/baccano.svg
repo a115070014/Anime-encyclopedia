@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg-baccano" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#331814"/>
+      <stop offset="100%" stop-color="#140B0C"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg-baccano)"/>
+  <rect x="14" y="14" width="452" height="272" rx="10" fill="none" stroke="#F59E0B" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="70" y="135" width="340" height="72" rx="10" fill="#1F1210" stroke="#F59E0B" stroke-width="2.5" opacity="0.85"/><rect x="95" y="152" width="44" height="28" rx="3" fill="#F59E0B" opacity="0.65"/><rect x="155" y="152" width="44" height="28" rx="3" fill="#F59E0B" opacity="0.65"/><rect x="215" y="152" width="44" height="28" rx="3" fill="#F59E0B" opacity="0.65"/><rect x="275" y="152" width="44" height="28" rx="3" fill="#F59E0B" opacity="0.65"/><rect x="335" y="152" width="44" height="28" rx="3" fill="#FB7185" opacity="0.75"/><line x1="0" y1="224" x2="480" y2="224" stroke="#F59E0B" stroke-width="3" opacity="0.45"/>
+  <text x="240" y="256" text-anchor="middle" fill="#F1F5F9" font-family="Georgia, serif" font-size="18" font-weight="700" letter-spacing="3">BACCANO!</text>
+  <text x="240" y="276" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12" letter-spacing="1">2007 · 爵士群像</text>
+</svg>

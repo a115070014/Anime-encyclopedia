@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>全部動漫圖鑑與標籤反查｜AniAtlas 隱番圖鑑庫</title>
+  <meta name="description" content="一覽站內現有全部動漫作品，並提供四大維度標籤交集與劇情記憶線索搜尋，忘記片名也能精準找回。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">A</span>
+        <span>AniAtlas<span class="brand-sub">隱番圖鑑庫</span></span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="切換導覽選單" aria-expanded="false">☰</button>
+      <nav aria-label="主導覽列">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="catalog.html" class="nav-link active" aria-current="page">全部動漫圖鑑</a></li>
+          <li><a href="gems.html" class="nav-link">冷門遺珠專區</a></li>
+          <li><a href="submit.html" class="nav-link">尋番與投稿</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 頁面頂部 Banner -->
+    <section class="page-banner page-banner--catalog">
+      <div class="container">
+        <span class="section-eyebrow">COMPLETE ANIME DIRECTORY & TAG FINDER</span>
+        <h1>全部動漫圖鑑與標籤反查系統</h1>
+        <p>
+          下方預設列出站內收錄的<strong>現有全部動漫</strong>。若你一時想不起片名，可以直接輸入劇情線索關鍵字，或點選下方多個標籤進行交集過濾。
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <!-- 標籤搜尋面板 -->
+        <section class="finder-panel" aria-label="標籤與記憶線索搜尋器">
+          <div class="search-toolbar">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="想不到片名？試著輸入劇情記憶，如：賣藥郎、太空垃圾、微波爐、灰羽、海象..."
+                aria-label="搜尋片名、別名或記憶線索"
+              >
+            </div>
+            <select id="match-mode" class="select-control" aria-label="標籤比對模式">
+              <option value="AND">同時符合已選標籤 (交集 AND)</option>
+              <option value="OR">符合任一已選標籤 (聯集 OR)</option>
+            </select>
+            <select id="sort-select" class="select-control" aria-label="排序方式">
+              <option value="default">預設收錄順序</option>
+              <option value="rarity">冷門度：極冷門優先</option>
+              <option value="year-desc">年份：新到舊</option>
+              <option value="year-asc">年份：舊到新</option>
+            </select>
+          </div>
+
+          <div id="tag-dimensions" class="tag-dimensions"></div>
+
+          <div class="finder-status-bar">
+            <p id="results-summary" class="results-summary">
+              目前顯示站內現有全部收錄：共 <strong>18</strong> 部動漫
+            </p>
+            <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm">
+              清除所有篩選，顯示全部動漫
+            </button>
+          </div>
+        </section>
+
+        <!-- 全部動漫網格列表 -->
+        <section aria-label="動漫作品列表">
+          <div id="anime-grid" class="grid-3"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <h2 style="margin: 0 0 0.5rem; font-family: var(--font-heading);">沒有同時符合所有條件的作品</h2>
+            <p style="margin: 0 0 1.25rem; color: var(--text-muted);">
+              建議將上方比對模式切換為「符合任一已選標籤 (OR)」，或減少幾個標籤再試試看；也可以前往尋番頁留下你的記憶線索！
+            </p>
+            <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
+              <button type="button" id="empty-reset-btn" class="btn btn-primary">顯示現有全部動漫</button>
+              <a href="submit.html" class="btn btn-outline">前往留下尋番線索</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- 作品詳情彈窗 Modal -->
+  <div id="anime-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="關閉詳情視窗">✕</button>
+      <div id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">AniAtlas 隱番圖鑑庫</h3>
+          <p style="margin: 0; color: var(--text-muted); font-size: 0.92rem; max-width: 44ch;">
+            專為尋找冷門動漫、以及忘記片名時靠多維度標籤反查作品而設計的純靜態動漫百科全書。
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">網站頁面導覽</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁（快速線索入口）</a></li>
+            <li><a href="catalog.html">全部動漫圖鑑（現有全部收錄）</a></li>
+            <li><a href="gems.html">冷門遺珠專區</a></li>
+            <li><a href="submit.html">尋番與投稿</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">標籤探索捷徑</h3>
+          <ul class="footer-links">
+            <li><a href="catalog.html?tag=%E6%A5%B5%E5%86%B7%E9%96%80%E9%81%BA%E7%8F%A0">只看極冷門遺珠</a></li>
+            <li><a href="catalog.html">全部作品清單</a></li>
+            <li><a href="submit.html">找不到？提交協尋線索</a></li>
+            <li><a href="#top">回到頁面頂部 ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AniAtlas 隱番圖鑑庫｜純靜態多頁式動漫百科企劃實作</span>
+        <span>技術架構：HTML5 + 共用 style.css + 原生 JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg-kaiba" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2438"/>
+      <stop offset="100%" stop-color="#0D121E"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg-kaiba)"/>
+  <rect x="14" y="14" width="452" height="272" rx="10" fill="none" stroke="#FBBF24" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="240" cy="138" r="62" fill="#FDE68A" opacity="0.2" stroke="#FBBF24" stroke-width="2.5"/><circle cx="240" cy="138" r="22" fill="#0D121E" stroke="#FB7185" stroke-width="3"/><circle cx="155" cy="90" r="10" fill="#38BDF8" opacity="0.7"/><circle cx="325" cy="185" r="12" fill="#FB7185" opacity="0.7"/>
+  <text x="240" y="256" text-anchor="middle" fill="#F1F5F9" font-family="Georgia, serif" font-size="18" font-weight="700" letter-spacing="3">KAIBA</text>
+  <text x="240" y="276" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12" letter-spacing="1">2008 · 記憶科幻</text>
+</svg>
